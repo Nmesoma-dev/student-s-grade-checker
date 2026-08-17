@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="grade-checker.css">
+</head>
+<body id="body">
+     <h1 id="heading1">Student Grade Checker</h1>
+    <section id="section">  
+         <form action=""> 
+            <div class="div">
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" placeholder="eg.Soma" required>
+            </div>
+            <div class="div">
+                <label for="scores">Student Score:</label>
+                <input type="number" id="scores" placeholder="eg.50" min="0" max="100" required>
+            </div>
+            <div class="div">
+                <label for="img">Student Image URL:</label>
+                <input type="url" id="img-url" required>
+            </div>
+             <button type="submit" id="button">Check Result</button>  
+       </form>
+        <div id="grade-div">
+
+        </div>  
+    </section>
+    
+    <script src="grade-checker.js"></script>
+</body>
+</html>
